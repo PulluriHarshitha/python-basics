@@ -1,5 +1,5 @@
 #recursion 1 to n numbers
-# def print_numbers(n, i=1):
+def print_numbers(n, i=1):
 #     if i > n:
 #         return
 #     print(i)
