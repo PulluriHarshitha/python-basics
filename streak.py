@@ -178,7 +178,7 @@ import random
 if guess == num:
      print("Correct!")
 else:
-#     print("Wrong! Number was:", num)
+     print("Wrong! Number was:", num)
 
 
 # #dictionary example
