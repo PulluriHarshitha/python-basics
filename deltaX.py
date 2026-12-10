@@ -5,7 +5,7 @@ c = 300
 if a > b and a > c:
     print(a, "is largest" )
 
-s = "python_programming"
+s = " python_programming "
 print(s.strip())
 
 numbers = [10, 50, 20, 80, 30]
